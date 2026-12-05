@@ -11,6 +11,7 @@
 <link rel="icon" href="/jjle-favicon.png" type="image/png">
 <!-- Bump ?v= whenever home.css changes: GitHub Pages caches it for 10 minutes. -->
 <link rel="stylesheet" href="/home.css?v=20260922e">
+<link rel="stylesheet" href="index.css?v=20261205f">
 </head>
 <body contenteditable="false" spellcheck="true">
 
@@ -34,86 +35,81 @@
 </header>
 
 <main>
-
-<section class="hero">
-  <div class="hero-content">
-    <h1>JJLE Innovations</h1>
-    <span class="section-eyebrow">Apps that make a difference</span>
-    <p class="hero-tagline">Building smarter tools designed to make everyday tasks simpler, smarter, and more manageable.</p>
-  </div>
-  <div class="hero-watermark" aria-hidden="true">
-    <img src="/jjle-mark.webp" alt="">
-  </div>
-</section>
-
-<section class="apps-section" aria-labelledby="apps-title">
-  <div class="section-heading">
-    <h2 id="apps-title">Apps</h2>
-  </div>
-
-  <article class="app-card">
-    <div class="app-card-glow" aria-hidden="true"></div>
-
-    <div class="app-header">
-      <div class="app-icon-wrapper">
-        <img class="app-icon" src="/icon-512.png" alt="Mail Assistant icon">
-      </div>
-      <div class="app-heading">
-        <div class="app-title-row">
-          <h3>Mail Assistant</h3>
-        </div>
-        <p class="app-summary">Better visibility and more control over high-volume Apple Mail accounts.</p>
-      </div>
+  <section class="hero">
+    <div class="hero-content">
+      <h1>JJLE Innovations</h1>
+      <span class="section-eyebrow">Apps that make a difference</span>
+      <p class="hero-tagline">
+        Building smarter tools designed to make everyday tasks simpler, smarter, and more manageable.
+      </p>
     </div>
-
-    <div class="app-description">
-      <p>Mail Assistant is a macOS app that makes an existing Apple Mail setup far more manageable with advance search features and reports. It does not fetch, send, or store mail of its own — everything it shows is read from the copy of your mail that Apple Mail has already downloaded to your Mac, and every action done on emails, it does by asking Apple Mail to do the work.</p>
+    <div aria-hidden="true" class="hero-watermark"><img src="jjle-mark.webp" alt=""/></div>
+  </section>
+  <section aria-labelledby="apps-title" class="apps-section">
+    <div class="section-heading">
+      <h2 id="apps-title">Apps</h2>
     </div>
-
-    <div class="feature-grid">
-      <div class="feature-card">
-        <div class="feature-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><rect x="4" y="11" width="4" height="9" rx="1.2"></rect><rect x="10" y="4" width="4" height="16" rx="1.2"></rect><rect x="16" y="8" width="4" height="12" rx="1.2"></rect></svg>
-        </div>
-        <div>
-          <h4>Inbox Insights</h4>
-          <p>Go beyond basic storage stats: senders ranked by volume and size, what is arriving week by week, and lists of senders who have gone dormant or that you have never once opened or ones you actively communicate with.</p>
-        </div>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon violet" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5z"></path><path d="m2 12 2.2-1.1 7.8 3.9 7.8-3.9L22 12l-10 5z" opacity=".75"></path><path d="m2 17 2.2-1.1 7.8 3.9 7.8-3.9L22 17l-10 5z" opacity=".5"></path></svg>
-        </div>
-        <div>
-          <h4>Single and Bulk&nbsp;<span style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Display&quot;, &quot;SF Pro Text&quot;, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif;">Mailbox Management</span></h4>
-          <p>Perform advance search on every account at once or one at a time, then move mail to folders or trash, mark read/unread or unsubscribe from hundreds of messages in a single pass.</p>
+    <article class="app-card">
+      <div aria-hidden="true" class="app-card-glow"></div>
+      <div class="app-header">
+        <div class="app-icon-wrapper"><img src="icon-512.png" alt="Mail Assistant icon" class="app-icon"/></div>
+        <div class="app-heading">
+          <div class="app-title-row">
+            <h3>Mail Assistant</h3>
+          </div>
+          <p class="app-summary">Better visibility and more control over high-volume Apple Mail accounts.</p>
         </div>
       </div>
-      <div class="feature-card">
-        <div class="feature-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M12.5 8c-2.65 0-5.05.99-6.9 2.6L2 7v9h9l-3.62-3.62c1.39-1.16 3.16-1.88 5.12-1.88 3.54 0 6.55 2.31 7.6 5.5l2.37-.78C21.08 11.03 17.15 8 12.5 8z"></path></svg>
+      <div class="app-description">
+        <p>
+          Mail Assistant is a macOS app that makes an existing Apple Mail setup far more manageable with advance search features and reports. It does not fetch, send, or store mail of its own — everything it shows is read from the copy of your mail that Apple Mail has already downloaded to your Mac, and every action done on emails, it does by asking Apple Mail to do the work.
+        </p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div aria-hidden="true" class="feature-icon">
+            <svg viewBox="0 0 24 24"><rect x="4" y="11" width="4" height="9" rx="1.2"></rect><rect x="10" y="4" width="4" height="16" rx="1.2"></rect><rect x="16" y="8" width="4" height="12" rx="1.2"></rect></svg>
+          </div>
+          <div>
+            <h4>Inbox Insights</h4>
+            <p>
+              Go beyond basic storage stats: senders ranked by volume and size, what is arriving week by week, and lists of senders who have gone dormant or that you have never once opened or ones you actively communicate with.
+            </p>
+          </div>
         </div>
-        <div>
-          <h4>Reversible Actions</h4>
-          <p>Every action performed on mail can be reversed using Restore. The only exception is if items moved to trash were deleted by retention policy of the mail provided or trash emptied by account holder.</p>
+        <div class="feature-card">
+          <div aria-hidden="true" class="feature-icon violet">
+            <svg viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5z"></path><path d="m2 12 2.2-1.1 7.8 3.9 7.8-3.9L22 12l-10 5z" opacity=".75"></path><path d="m2 17 2.2-1.1 7.8 3.9 7.8-3.9L22 17l-10 5z" opacity=".5"></path></svg>
+          </div>
+          <div>
+            <h4>Single and Bulk <span id="ihi2f">Mailbox Management</span></h4>
+            <p>
+              Perform advance search on every account at once or one at a time, then move mail to folders or trash, mark read/unread or unsubscribe from hundreds of messages in a single pass.
+            </p>
+          </div>
+        </div>
+        <div class="feature-card">
+          <div aria-hidden="true" class="feature-icon">
+            <svg viewBox="0 0 24 24"><path d="M12.5 8c-2.65 0-5.05.99-6.9 2.6L2 7v9h9l-3.62-3.62c1.39-1.16 3.16-1.88 5.12-1.88 3.54 0 6.55 2.31 7.6 5.5l2.37-.78C21.08 11.03 17.15 8 12.5 8z"></path></svg>
+          </div>
+          <div>
+            <h4>Reversible Actions</h4>
+            <p>
+              Every action performed on mail can be reversed using Restore. The only exception is if items moved to trash were deleted by retention policy of the mail provided or trash emptied by account holder.
+            </p>
+          </div>
         </div>
       </div>
-    </div>
-
-    <div class="app-footer">
-      <div class="app-badges">
-        <span class="badge"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M4 6a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v9H4zm2 1v6h12V7zM2 16h20v1a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"></path></svg>macOS 14 or later</span>
-        <span class="badge"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2a5 5 0 0 0-5 5v3H6a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V11a1 1 0 0 0-1-1h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 0 1 6 0v3z"></path></svg>App requires no internet or sign in itself to use.</span>
-        <span class="badge"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6a1 1 0 0 1 1-1h18a1 1 0 0 1 1 1v.4l-10 6.2L2 6.4zm0 2.8 10 6.2 10-6.2V18a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"></path></svg>Works with Apple Mail only right now</span>
+      <div class="app-footer" id="izv58">
+        <div class="app-badges">
+          <span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true" class="badge-icon"><path fill-rule="evenodd" d="M4 6a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v9H4zm2 1v6h12V7zM2 16h20v1a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"></path></svg>macOS 14 or later</span> <span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true" class="badge-icon"><path fill-rule="evenodd" d="M12 2a5 5 0 0 0-5 5v3H6a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V11a1 1 0 0 0-1-1h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 0 1 6 0v3z"></path></svg>App requires no internet or sign in itself to use.</span> <span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true" class="badge-icon"><path d="M2 6a1 1 0 0 1 1-1h18a1 1 0 0 1 1 1v.4l-10 6.2L2 6.4zm0 2.8 10 6.2 10-6.2V18a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"></path></svg>Works with Apple Mail only right now</span>
+        </div>
+        <div class="app-actions" id="is3wcz">
+          <a href="mail-assistant/support.html" class="button button-secondary">Support</a> <a href="mail-assistant/" id="ip8ke5" class="button button-primary">Learn more<svg viewBox="0 0 24 24" aria-hidden="true" id="inmsfj"><path d="M13.3 5.3 12 6.6l4.4 4.4H4v2h12.4L12 17.4l1.3 1.3L20 12z"></path></svg></a><a href="https://apps.apple.com/us/app/mail-assistant-sort-clean/id6817632398?mt=12" id="izz7wj" target="_blank" rel="noopener" class="button button-primary">Get the App from App Store<svg viewBox="0 0 24 24" aria-hidden="true" id="iwnx3m"><path d="M13.3 5.3 12 6.6l4.4 4.4H4v2h12.4L12 17.4l1.3 1.3L20 12z"></path></svg></a>
+        </div>
       </div>
-      <div class="app-actions">
-        <a class="button button-secondary" href="/mail-assistant/support.html">Support</a>
-        <a class="button button-primary" href="/mail-assistant/">Learn more<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.3 5.3 12 6.6l4.4 4.4H4v2h12.4L12 17.4l1.3 1.3L20 12z"></path></svg></a>
-      </div>
-    </div>
-  </article>
-</section>
-
+    </article>
+  </section>
 </main>
 
 <footer>
