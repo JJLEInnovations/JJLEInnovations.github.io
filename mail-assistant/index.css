@@ -1,0 +1,32 @@
+#iczp9u {
+  font-size: 23px;
+  letter-spacing: -0.018em;
+  background-color: rgba(0, 0, 0, 0);
+  color: rgb(255, 255, 255);
+}
+
+.hle-link-button {
+  display: inline-block;
+  padding-top: 10px;
+  padding-right: 18px;
+  padding-bottom: 10px;
+  padding-left: 18px;
+  border-top-left-radius: 999px;
+  border-top-right-radius: 999px;
+  border-bottom-right-radius: 999px;
+  border-bottom-left-radius: 999px;
+  color: var(--blue, #2563eb);
+  font-weight: 600;
+  text-decoration-line: none;
+  text-decoration-thickness: initial;
+  text-decoration-style: initial;
+  text-decoration-color: initial;
+}
+
+#ive5rg {
+  padding: 0px;
+}
+
+#words-1 {
+  color: var(--affirm);
+}
