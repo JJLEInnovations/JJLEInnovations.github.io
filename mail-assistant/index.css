@@ -24,9 +24,19 @@
 }
 
 #ive5rg {
-  padding: 0px;
+  padding-top: 0px;
+  padding-right: 0px;
+  padding-bottom: 0px;
+  padding-left: 0px;
 }
 
-#words-1 {
-  color: var(--affirm);
+.hle-picture-link {
+  display: inline-block;
+  line-height: 0;
+}
+
+.hle-picture-link img {
+  display: block;
+  max-width: 100%;
+  height: auto;
 }
