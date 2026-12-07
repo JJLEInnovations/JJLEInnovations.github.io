@@ -1,3 +1,14 @@
 #ihi2f {
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Helvetica, Arial, sans-serif;
 }
+
+.hle-picture-link {
+  display: inline-block;
+  line-height: 0;
+}
+
+.hle-picture-link img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
